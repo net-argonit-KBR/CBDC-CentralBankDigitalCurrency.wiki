@@ -16,4 +16,4 @@ GUIs are ATM, Till, glyph (emoticon series)
 
 4 Certificate - Root Certificate - Certificate ``n-Level``
 
-4 ALTERNATE SYSTEM OF RECORD Cash account Planned - with purchase order number and invoice. Purchase of a denomination generates reference. Inland Revenue Tax account (subset) with all organizations and individuals settles, for example, an existing accounting program interface.
+5 ALTERNATE SYSTEM OF RECORD Cash account Planned - with purchase order number and invoice. Purchase of a denomination generates reference. Inland Revenue Tax account (subset) with all organizations and individuals settles, for example, an existing accounting program interface.
