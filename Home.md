@@ -8,7 +8,9 @@ https://www.ecb.europa.eu/press/key/date/2022/html/ecb.sp220615~0b859eb8bc.en.ht
 to achieve a universal, instant (including peer-to-peer), and platform agnostic solution infers that the solution-
  - meets the lowest digital common denominator.
  - resolves the question of change at a User level.
+
 the lowest digital common denominator appears to be standard mobile phone and SMS
+
 2 futureproof - what is the need for an interoperable standard to apply to all CBDC solutions? How often can a CBDC be implemented within one country?
 
 Currency domain web notes at
